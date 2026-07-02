@@ -1,0 +1,23 @@
+/* Minimal CSS for modern look */
+.button {
+    -fx-cursor: hand;
+    -fx-transition: all 0.2s;
+}
+.button:hover {
+    -fx-opacity: 0.8;
+}
+.card {
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 5);
+}
+.sidebar-button {
+    -fx-alignment: CENTER_LEFT;
+}
+.text-field, .password-field, .combo-box, .text-area {
+    -fx-background-radius: 5;
+    -fx-border-color: #bdc3c7;
+    -fx-border-radius: 5;
+}
+.text-field:focused {
+    -fx-border-color: #3498db;
+}
